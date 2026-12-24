@@ -65,12 +65,11 @@ export const experienceEntries: ExperienceEntry[] = [
     period: 'August 2018 – August 2019',
     designation: 'Assembler',
     description:
-      'Worked in automotive component manufacturing with exposure to assembly, machining and inspection activities.',
+      'Worked across assembly, quality inspection, and non-ferrous foundry operations, gaining practical exposure to automotive component manufacturing and metal-casting processes.',
     responsibilities: [
-      'Assembly operations.',
-      'Production activities.',
-      'Machining.',
-      'Visual inspection.',
+      'Assembly and production operations.',
+      'Quality inspection and visual checking.',
+      'Foundry operations.',
     ],
   },
   {

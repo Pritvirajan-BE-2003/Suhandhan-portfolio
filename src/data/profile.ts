@@ -10,6 +10,7 @@ export const profile = {
   name: 'SUHANDHAN S V',
   shortName: 'Suhandhan S V',
   designation: 'Senior Quality Assurance / Quality Control Engineer',
+  totalExperience: '8+ Years',
   experienceSpan: '2018 – Present',
   currentOrganisation: 'AQUA Group – Aquasub Engineering',
   currentSpecialisation: 'Non-Ferrous Foundry Quality Assurance and Operations',
@@ -53,7 +54,7 @@ export const heroContent = {
   headingLine1: 'Precision in Every Process.',
   headingLine2: 'Quality in Every Casting.',
   supportingText:
-    'Mechanical Engineering professional with 6+ years of hands-on experience in non-ferrous foundry operations, quality assurance, aluminium and bronze casting, metallurgical testing and production management.',
+    'Mechanical Engineering professional with 8+ years of hands-on experience in non-ferrous foundry operations, quality assurance, aluminium and bronze casting, metallurgical testing and production management.',
   capabilities: [
     { index: '01', label: 'Foundry Operations' },
     { index: '02', label: 'Quality Assurance' },
@@ -64,13 +65,13 @@ export const heroContent = {
 export const summaryContent = {
   heading: 'Engineering Experience Built on Precision',
   paragraphs: [
-    'I am a Mechanical Engineer with more than six years of experience across non-ferrous foundry quality assurance, manufacturing operations and production environments.',
+    'I am a Mechanical Engineer with 8+ years of experience across non-ferrous foundry quality assurance, manufacturing operations and production environments.',
     'My professional experience includes aluminium and bronze casting, chemical composition analysis, mechanical testing, optical emission spectrometer analysis, foundry sand testing, visual inspection and dimensional inspection.',
     'I also have practical experience managing Pep-set / No-Bake moulding operations and aluminium and bronze melting processes.',
     'Throughout my career, I have worked across production, assembly, manufacturing quality and operational activities, developing a practical understanding of industrial processes and quality requirements.',
   ],
   metrics: [
-    { value: '6+ Years', label: 'Professional Experience' },
+    { value: '8+ Years', label: 'Professional Experience' },
     { value: '2', label: 'Core Casting Materials' },
     { value: '4', label: 'Organisations' },
     { value: '3', label: 'Core Expertise Areas' },
